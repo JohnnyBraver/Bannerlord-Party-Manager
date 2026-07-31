@@ -9,5 +9,8 @@
     </ProjectReference>
     <None Include="$(CoreRoot)/**/*.cs" Exclude="$(CoreRoot)/obj/**;$(CoreRoot)/bin/**" Link="SettlementAutomationCore/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="'$(IsTestProject)' == 'true'" />
     <None Include="$(MSBuildThisFileDirectory)PartyManager/**/*.cs" Exclude="$(MSBuildThisFileDirectory)PartyManager/obj/**;$(MSBuildThisFileDirectory)PartyManager/bin/**" Link="PartyManager/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="'$(IsTestProject)' == 'true'" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory).tmp/classifier/46415d3b8b149f5e3255e4690c3182aed6994250/TroopClassifier/TroopClassifier.csproj">
+      <Private Condition="'$(IsTestProject)' != 'true'">false</Private>
+    </ProjectReference>
   </ItemGroup>
 </Project>
