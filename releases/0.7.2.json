@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "PartyManager",
+  "version": "0.7.2",
+  "tag": "PartyManager-v0.7.2",
+  "commit": "5b42d6593e66efc104e2b6e805ac3e9d73824e6e",
+  "environmentCommit": "5553e12882929f4ce20f0ed6b49f055545121730",
+  "dotnetSdk": "8.0.403",
+  "nativeVersion": "v1.5.7",
+  "configuration": "Release",
+  "dependencyMode": "Development",
+  "dependencies": [
+    {
+      "id": "SettlementAutomationCore",
+      "repository": "Bannerlord-Automation-Core",
+      "version": "v0.7.2",
+      "commit": "072aff96a346dc99f7b37a06d88835d4515c514d"
+    },
+    {
+      "id": "TroopClassifier",
+      "repository": "Bannerlord-Troop-Classifier",
+      "version": "v0.4.0",
+      "commit": "44edf5f125fdaf92992a3c73c6510d5294ceab42"
+    }
+  ],
+  "package": {
+    "name": "PartyManager-0.7.2.zip",
+    "sha256": "B073F313D52FFFF3BA0D7658972E80A3486E232CEDE796FC012BEA2D31D0058C"
+  },
+  "metadataSha256": "3AAAAF38AD553FB6BB953E7ABFB6D5AEFEFCFD8FFB6706E2E3A1B371AEB3BE99"
+}
